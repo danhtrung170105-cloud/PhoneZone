@@ -1,0 +1,48 @@
+# Maven
+target/
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+nbproject/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Env
+.env
+.env.local
+
+# Quarkus
+.quarkus/
+quarkus.log
+
+# Docker
+.docker/
+
+# Local credentials and generated JWT keys
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+k8s/02-secrets.yaml
+.codex-review/
+build/
+dist/
+node_modules/
+*.class
+*.rar
+*.zip
